@@ -1,6 +1,6 @@
 context:
-  version: "3.0.11"
-  build_number: 2
+  version: "3.0.12"
+  build_number: 0
 
 recipe:
   name: pkgconf-split
@@ -8,7 +8,7 @@ recipe:
 
 source:
   url: https://github.com/pkgconf/pkgconf/archive/pkgconf-${{ version }}.tar.gz
-  sha256: d2c8a0965d5b80dcc454cc999ad5edb8bfbc4d8e65cde7a6f19a5cb7ecaf3377
+  sha256: fb6ec2f65da3a58e855fecea88cf7ec337bb5eab190fb6c367758740aba89308
 
 build:
   number: ${{ build_number }}
